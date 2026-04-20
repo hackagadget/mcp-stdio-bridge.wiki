@@ -155,6 +155,21 @@ Planned features and future considerations are tracked in
 
 ---
 
+## Examples
+
+Ready-to-use configuration templates are in the
+[`examples/`](https://github.com/hackagadget/mcp-stdio-bridge/tree/main/examples) directory:
+
+| File | Description |
+|---|---|
+| [`wp-cli-wrapper.yaml`](https://github.com/hackagadget/mcp-stdio-bridge/blob/main/examples/wp-cli-wrapper.yaml) | Manage WordPress via MCP using a mix of allowlist and denylist rules |
+| [`git-wrapper.yaml`](https://github.com/hackagadget/mcp-stdio-bridge/blob/main/examples/git-wrapper.yaml) | Expose Git operations to local clients (allowlist-only) |
+| [`sqlite-proxy.yaml`](https://github.com/hackagadget/mcp-stdio-bridge/blob/main/examples/sqlite-proxy.yaml) | Bridge an existing SQLite MCP server to SSE |
+| [`security-patterns.yaml`](https://github.com/hackagadget/mcp-stdio-bridge/blob/main/examples/security-patterns.yaml) | Advanced regex-based security filtering |
+| [`docker-tool-wrapper.yaml`](https://github.com/hackagadget/mcp-stdio-bridge/blob/main/examples/docker-tool-wrapper.yaml) | Per-tool custom environment variables with Docker |
+
+---
+
 ## Links
 
 - [GitHub Repository](https://github.com/hackagadget/mcp-stdio-bridge)
