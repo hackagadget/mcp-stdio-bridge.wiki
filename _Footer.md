@@ -1,0 +1,1 @@
+[Home](Home) · [Repository](https://github.com/hackagadget/mcp-stdio-bridge) · [Issues](https://github.com/hackagadget/mcp-stdio-bridge/issues) · [Changelog](https://github.com/hackagadget/mcp-stdio-bridge/blob/main/CHANGELOG.md) · [PyPI](https://pypi.org/project/mcp-stdio-bridge/)
